@@ -1,0 +1,2 @@
+# AV Creation — Wedding Collection
+Static GitHub Pages website. Upload index.html, style.css and script.js to the root of a new repository. In Settings > Pages choose Deploy from a branch, main, / (root), and Save. Open the published URL. No build or dependencies required. Google Fonts load online with local fallback fonts. Package cards support native touch swipe, arrow controls and dot navigation. The reference site was recreated from its accessible page content; original CSS/JS were unavailable. Album artwork is CSS-based, not a product photograph.
